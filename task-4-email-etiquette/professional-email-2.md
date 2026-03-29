@@ -16,7 +16,7 @@ I am particularly drawn to this opportunity because of TechCorp's reputation for
 Although I am in my first year, I have been actively building my technical skill set through:
 - Coursework in Programming Fundamentals (C++, Python)
 - Personal projects hosted on GitHub, including weather app, and airline reservation system.
-- Participation in coding challenges on platforms like HackerRank
+- Participation in coding challenges on platforms like CodeShef
 - Developing strong collaboration skills through academic group projects
 
 I am a quick learner, highly motivated, and enthusiastic about leveraging this internship to develop both technical expertise and professional soft skills. I am available for the entire summer break from 10/04/2026 to 10/06/2026 and can work full-time.
