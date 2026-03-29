@@ -132,7 +132,7 @@ Created a comprehensive "Stay Safe Online" guide with 12 specific, actionable ti
 
 **Personal Reflection:** Documented surprising insights from research and committed to implementing 2FA on all accounts + weekly transaction monitoring.
 
-**Deliverable:** Case study + 12-point prevention checklist + personal reflection
+**Deliverable:** Case study + 12-point prevention checklist
 
 ---
 
@@ -169,7 +169,7 @@ Through this project, I have developed practical competencies in:
 
 **Submission Mode:** GitHub Repository Link via VITyarthi Portal  
 **Repository URL:** https://github.com/anish27863/digital-literacy-project <br>
-**Submission Date:** 28/03/2026  
+**Submission Date:** 29/03/2026  
 
 ---
 
