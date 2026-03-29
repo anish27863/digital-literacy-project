@@ -4,7 +4,7 @@
 **Student Name:** Anish Saha <br>
 **Registration Number:** 25MIM10055 <br>
 **Branch:** Int. Mtech. AI <br>
-**Academic Year:** 2024-2025  <br>
+**Academic Year:** 2025-2026  <br>
 **Institution:** VIT Bhopal University
 
 ---
